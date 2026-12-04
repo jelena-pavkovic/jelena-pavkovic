@@ -33,7 +33,7 @@ Building web & mobile applications with modern technologies
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| **[Task Manager](https://github.com/jelena-pavkovic/taskmanager_be)** | Full-stack project & task management system with JWT auth, role-based access, and admin panel | Spring Boot + Next.js |
+| **[Task Manager](https://github.com/jelena-pavkovic/taskmanager_be)** | Full-stack project & task management system with JWT auth, role-based access, and admin panel | [Backend](https://github.com/jelena-pavkovic/taskmanager_be) · [Frontend](https://github.com/jelena-pavkovic/taskmanager_fe) |
 | **[Angular Toy Store](https://github.com/jelena-pavkovic/angular-kva)** | Client-side e-commerce with advanced filtering, reservations, profiles and local state management | Angular + TypeScript |
 | **[PHP Office Shop](https://github.com/jelena-pavkovic/php_shop)** | Classic full-stack e-commerce with cart, stock management, discounts and admin dashboard | PHP + MySQL |
 | **[Kulinarko](https://github.com/jelena-pavkovic/kulinarko-fastAPI)** | Recipe storage & shopping list application (mobile + API) | Flutter + FastAPI |
